@@ -25,14 +25,6 @@ Estudiante de **Lic. Sistemas de Información de las Organizaciones (UBA)**.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
-
-### 📈 Estadísticas de GitHub
-
-<div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=niicoreinoso&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niicoreinoso&layout=compact&theme=tokyonight"/>
-</div>
 
 ---
 
