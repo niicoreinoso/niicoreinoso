@@ -1,6 +1,6 @@
 # Hola, soy Nicolas 👋
 
-Estudiante de **Lic. en Sistemas de Información de las Organizaciones (UBA)** | Enfocado en Análisis de Datos
+Estudiante de **Lic. en Sistemas de Información de las Organizaciones (UBA)** 
 
 ---
 
