@@ -1,6 +1,6 @@
 # Hola, soy Nicolas 👋
 
-Estudiante de **Lic. en Sistemas de Información de las Organizaciones (UBA)** 
+Estudiante de **Lic. en Sistemas de Información de las Organizaciones (UBA)** y socio fundador de **[NJ Studio](https://njstudio.com.ar/)**, donde desarrollamos sistemas, tableros y automatizaciones para pymes.
 
 ---
 
@@ -26,4 +26,4 @@ Estudiante de **Lic. en Sistemas de Información de las Organizaciones (UBA)**
 ---
 
 ### 📬 Contacto y Redes
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/niicoreinoso) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nicoereinoso5@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-reinoso-867805309/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nicoereinoso5@gmail.com)
